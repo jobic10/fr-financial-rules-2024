@@ -1,0 +1,384 @@
+{
+ "note": "US Federal Register final rules (2024-2026) from financial regulators. Full text; read each to recover the compliance obligations.",
+ "count": 54,
+ "rules": [
+  {
+   "document_number": "2026-12787",
+   "title": "Financial Data Transparency Act Joint Data Standards",
+   "agency": "Treasury Department",
+   "date": "2026-06-25",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2026-12787.txt"
+  },
+  {
+   "document_number": "2026-10132",
+   "title": "Rescission of Policy Regarding Denials in Settlements of Enforcement Actions",
+   "agency": "Securities and Exchange Commission",
+   "date": "2026-05-21",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2026-10132.txt"
+  },
+  {
+   "document_number": "2026-05635",
+   "title": "Application of the Federal Securities Laws to Certain Types of Crypto Assets and Certain Transactions Involving Crypto Assets",
+   "agency": "Commodity Futures Trading Commission",
+   "date": "2026-03-23",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2026-05635.txt"
+  },
+  {
+   "document_number": "2026-04202",
+   "title": "Holding Foreign Insiders Accountable Act Disclosure",
+   "agency": "Securities and Exchange Commission",
+   "date": "2026-03-03",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2026-04202.txt"
+  },
+  {
+   "document_number": "2025-19316",
+   "title": "Extension of Compliance Date for Disclosure of Order Execution Information",
+   "agency": "Securities and Exchange Commission",
+   "date": "2025-10-02",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-19316.txt"
+  },
+  {
+   "document_number": "2025-18238",
+   "title": "Acceleration of Effectiveness of Registration Statements of Issuers With Certain Mandatory Arbitration Provisions",
+   "agency": "Securities and Exchange Commission",
+   "date": "2025-09-19",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-18238.txt"
+  },
+  {
+   "document_number": "2025-17402",
+   "title": "Extension of Compliance Dates for Electronic Submission of Certain Materials Under the Securities Exchange Act of 1934; Amendments Regarding the FOCUS Report",
+   "agency": "Securities and Exchange Commission",
+   "date": "2025-09-10",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-17402.txt"
+  },
+  {
+   "document_number": "2025-12016",
+   "title": "Extension of Compliance Date for Required Daily Computation of Customer and Broker-Dealer Reserve Requirements Under the Broker-Dealer Customer Protection Rule",
+   "agency": "Securities and Exchange Commission",
+   "date": "2025-07-01",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-12016.txt"
+  },
+  {
+   "document_number": "2025-11057",
+   "title": "Form PF; Reporting Requirements for All Filers and Large Hedge Fund Advisers; Further Extension of Compliance Date",
+   "agency": "Commodity Futures Trading Commission",
+   "date": "2025-06-16",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-11057.txt"
+  },
+  {
+   "document_number": "2025-05267",
+   "title": "Form PF; Reporting Requirements for All Filers and Large Hedge Fund Advisers",
+   "agency": "Commodity Futures Trading Commission",
+   "date": "2025-04-11",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-05267.txt"
+  },
+  {
+   "document_number": "2025-04705",
+   "title": "Investment Company Names; Extension of Compliance Date",
+   "agency": "Securities and Exchange Commission",
+   "date": "2025-03-20",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-04705.txt"
+  },
+  {
+   "document_number": "2025-03351",
+   "title": "Extension of Compliance Dates for Standards for Covered Clearing Agencies for U.S. Treasury Securities and Application of the Broker-Dealer Customer Protection Rule With Respect to U.S. Treasury Securities",
+   "agency": "Securities and Exchange Commission",
+   "date": "2025-03-04",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-03351.txt"
+  },
+  {
+   "document_number": "2025-02524",
+   "title": "Technical Amendments to Commission Rules and Forms",
+   "agency": "Securities and Exchange Commission",
+   "date": "2025-02-18",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-02524.txt"
+  },
+  {
+   "document_number": "2025-02138",
+   "title": "Form PF; Reporting Requirements for All Filers and Large Hedge Fund Advisers; Extension of Compliance Date",
+   "agency": "Commodity Futures Trading Commission",
+   "date": "2025-02-05",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-02138.txt"
+  },
+  {
+   "document_number": "2024-30433",
+   "title": "Electronic Submission of Certain Materials Under the Securities Exchange Act of 1934; Amendments Regarding the FOCUS Report",
+   "agency": "Securities and Exchange Commission",
+   "date": "2025-01-21",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-30433.txt"
+  },
+  {
+   "document_number": "2024-31178",
+   "title": "Daily Computation of Customer and Broker-Dealer Reserve Requirements Under the Broker-Dealer Customer Protection Rule",
+   "agency": "Securities and Exchange Commission",
+   "date": "2025-01-13",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-31178.txt"
+  },
+  {
+   "document_number": "2024-30494",
+   "title": "EDGAR Filer Access and Account Management",
+   "agency": "Securities and Exchange Commission",
+   "date": "2024-12-27",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-30494.txt"
+  },
+  {
+   "document_number": "2024-26387",
+   "title": "Conforming Amendments to Commission Rules and Forms",
+   "agency": "Securities and Exchange Commission",
+   "date": "2024-11-18",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-26387.txt"
+  },
+  {
+   "document_number": "2024-25570",
+   "title": "Covered Clearing Agency Resilience and Recovery and Orderly Wind-Down Plans",
+   "agency": "Securities and Exchange Commission",
+   "date": "2024-11-18",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-25570.txt"
+  },
+  {
+   "document_number": "2024-21867",
+   "title": "Regulation NMS: Minimum Pricing Increments, Access Fees, and Transparency of Better Priced Orders",
+   "agency": "Securities and Exchange Commission",
+   "date": "2024-10-08",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-21867.txt"
+  },
+  {
+   "document_number": "2024-19819",
+   "title": "Form N-PORT and Form N-CEN Reporting; Guidance on Open-End Fund Liquidity Risk Management Programs",
+   "agency": "Securities and Exchange Commission",
+   "date": "2024-09-11",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-19819.txt"
+  },
+  {
+   "document_number": "2024-19229",
+   "title": "Qualifying Venture Capital Funds Inflation Adjustment",
+   "agency": "Securities and Exchange Commission",
+   "date": "2024-08-30",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-19229.txt"
+  },
+  {
+   "document_number": "2024-14925",
+   "title": "Registration for Index-Linked Annuities and Registered Market Value Adjustment Annuities; Amendments To Form N-4 for Index-Linked Annuities, Registered Market Value Adjustment Annuities, and Variable Annuities; Other Technical Amendments",
+   "agency": "Securities and Exchange Commission",
+   "date": "2024-07-24",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-14925.txt"
+  },
+  {
+   "document_number": "2026-08494",
+   "title": "Small Business Lending Under the Equal Credit Opportunity Act (Regulation B)",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2026-05-01",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2026-08494.txt"
+  },
+  {
+   "document_number": "2026-07804",
+   "title": "Equal Credit Opportunity Act (Regulation B)",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2026-04-22",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2026-07804.txt"
+  },
+  {
+   "document_number": "2026-00085",
+   "title": "Truth in Lending Act (Regulation Z) Adjustment to Asset-Size Exemption Threshold",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2026-01-07",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2026-00085.txt"
+  },
+  {
+   "document_number": "2025-22875",
+   "title": "Appraisals for Higher-Priced Mortgage Loans Exemption Threshold",
+   "agency": "Treasury Department",
+   "date": "2025-12-16",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-22875.txt"
+  },
+  {
+   "document_number": "2025-22814",
+   "title": "Truth in Lending (Regulation Z)",
+   "agency": "Federal Reserve System",
+   "date": "2025-12-15",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-22814.txt"
+  },
+  {
+   "document_number": "2025-22813",
+   "title": "Consumer Leasing (Regulation M)",
+   "agency": "Federal Reserve System",
+   "date": "2025-12-15",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-22813.txt"
+  },
+  {
+   "document_number": "2025-22773",
+   "title": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2025-12-15",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-22773.txt"
+  },
+  {
+   "document_number": "2025-19689",
+   "title": "Registry of Nonbank Covered Persons Subject to Certain Agency and Court Orders; Rescission",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2025-10-29",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-19689.txt"
+  },
+  {
+   "document_number": "2025-19687",
+   "title": "Rules of Practice for Adjudication Proceedings",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2025-10-29",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-19687.txt"
+  },
+  {
+   "document_number": "2025-19671",
+   "title": "Fair Credit Reporting Act; Preemption of State Laws",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2025-10-28",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-19671.txt"
+  },
+  {
+   "document_number": "2025-19370",
+   "title": "Small Business Lending Under the Equal Credit Opportunity Act (Regulation B); Extension of Compliance Dates",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2025-10-02",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-19370.txt"
+  },
+  {
+   "document_number": "2025-18622",
+   "title": "Procedures for Supervisory Designation Proceedings",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2025-09-25",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-18622.txt"
+  },
+  {
+   "document_number": "2025-11244",
+   "title": "Small Business Lending Under the Equal Credit Opportunity Act (Regulation B); Extension of Compliance Dates",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2025-06-18",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-11244.txt"
+  },
+  {
+   "document_number": "2025-08643",
+   "title": "Protections for Borrowers Affected by the COVID-19 Emergency Under the Real Estate Settlement Procedures Act (RESPA), Regulation X; Rescission",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2025-05-16",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2025-08643.txt"
+  },
+  {
+   "document_number": "2024-30824",
+   "title": "Prohibition on Creditors and Consumer Reporting Agencies Concerning Medical Information (Regulation V)",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2025-01-14",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-30824.txt"
+  },
+  {
+   "document_number": "2024-30628",
+   "title": "Residential Property Assessed Clean Energy Financing (Regulation Z)",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2025-01-10",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-30628.txt"
+  },
+  {
+   "document_number": "2024-30988",
+   "title": "Consumer Financial Protection Circular 2024-07: Design, Marketing, and Administration of Credit Card Rewards Programs",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2024-12-30",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-30988.txt"
+  },
+  {
+   "document_number": "2024-29699",
+   "title": "Overdraft Lending: Very Large Financial Institutions",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2024-12-30",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-29699.txt"
+  },
+  {
+   "document_number": "2024-30653",
+   "title": "Truth in Lending Act (Regulation Z) Adjustment to Asset-Size Exemption Threshold",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2024-12-23",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-30653.txt"
+  },
+  {
+   "document_number": "2024-27836",
+   "title": "Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2024-12-10",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-27836.txt"
+  },
+  {
+   "document_number": "2024-27553",
+   "title": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2024-12-02",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-27553.txt"
+  },
+  {
+   "document_number": "2024-25079",
+   "title": "Required Rulemaking on Personal Financial Data Rights",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2024-11-18",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-25079.txt"
+  },
+  {
+   "document_number": "2024-23277",
+   "title": "Appraisals for Higher-Priced Mortgage Loans Exemption Threshold",
+   "agency": "Treasury Department",
+   "date": "2024-10-15",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-23277.txt"
+  },
+  {
+   "document_number": "2024-23276",
+   "title": "Consumer Leasing (Regulation M)",
+   "agency": "Federal Reserve System",
+   "date": "2024-10-15",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-23276.txt"
+  },
+  {
+   "document_number": "2024-23275",
+   "title": "Truth in Lending (Regulation Z)",
+   "agency": "Federal Reserve System",
+   "date": "2024-10-15",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-23275.txt"
+  },
+  {
+   "document_number": "2024-22962",
+   "title": "Debt Collection Practices (Regulation F); Deceptive and Unfair Collection of Medical Debt",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2024-10-04",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-22962.txt"
+  },
+  {
+   "document_number": "2024-18620",
+   "title": "Truth in Lending (Regulation Z); Consumer Protections for Home Sales Financed Under Contracts for Deed",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2024-08-23",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-18620.txt"
+  },
+  {
+   "document_number": "2024-17539",
+   "title": "Consumer Financial Protection Circular 2024-04: Whistleblower Protections Under CFPA Section 1057",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2024-08-09",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-17539.txt"
+  },
+  {
+   "document_number": "2024-16197",
+   "title": "Quality Control Standards for Automated Valuation Models",
+   "agency": "Treasury Department",
+   "date": "2024-08-07",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-16197.txt"
+  },
+  {
+   "document_number": "2024-16200",
+   "title": "Interagency Guidance on Reconsiderations of Value of Residential Real Estate Valuations",
+   "agency": "Treasury Department",
+   "date": "2024-07-26",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-16200.txt"
+  },
+  {
+   "document_number": "2024-12689",
+   "title": "Registry of Nonbank Covered Persons Subject to Certain Agency and Court Orders",
+   "agency": "Consumer Financial Protection Bureau",
+   "date": "2024-07-08",
+   "text_url": "https://raw.githubusercontent.com/jobic10/fr-financial-rules-2024/main/rules/2024-12689.txt"
+  }
+ ]
+}
